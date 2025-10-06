@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  @apply min-h-screen bg-night text-slate-100 antialiased;
+}
+
+body {
+  @apply m-0 flex flex-col font-display;
+}
+
+a {
+  @apply text-aura underline-offset-4 transition hover:text-portal focus:outline-none focus-visible:ring focus-visible:ring-portal/60;
+}
+
+button {
+  @apply focus-visible:ring focus-visible:ring-portal/60 focus-visible:outline-none;
+}
+
